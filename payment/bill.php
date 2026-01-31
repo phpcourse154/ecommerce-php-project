@@ -149,7 +149,7 @@ body {
     </p>
 
     <a href="../index.php" class="btn btn-primary">Continue Shopping</a><br>
-    <a href="../orders.php" class="btn btn-success">View Orders</a>
+    <a href="../orders.php" class="btn btn-success">View your Orders</a>
 </div>
 
 </body>
