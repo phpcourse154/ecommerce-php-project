@@ -1,0 +1,57 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f6f8;
+    margin: 0;
+}
+
+.admin-wrapper {
+    display: flex;
+}
+
+.main {
+    flex: 1;
+    padding: 20px 40px;
+}
+
+h1 {
+    font-size: 28px;
+    color: #333;
+    margin-bottom: 30px;
+}
+
+.cards {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    flex: 1 1 250px;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+    text-align: center;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 30px rgba(0,0,0,0.15);
+}
+
+.card h3 {
+    font-size: 18px;
+    color: #777;
+    margin-bottom: 10px;
+}
+
+.card h1 {
+    font-size: 48px;
+    color: #007bff;
+}
+
+/* Optional color variants */
+.card-products h1 { color: #28a745; }
+.card-users h1 { color: #ffc107; }
+.card-orders h1 { color: #dc3545; }
